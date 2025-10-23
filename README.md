@@ -1,5 +1,5 @@
 <h1 align="center" style="color:#00bfff;">Hi 👋, I'm Muskan Gautum</h1>
-<h3 align="center" style="color:#1abc9c;">A passionate 1st year student at GLA University Mathura</h3>
+<h3 align="center" style="color:#1abc9c;">A passionate 1st year student at GLA University Mathura </h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00bfff&center=true&vCenter=true&width=435&lines=Computer+Science+Student;Learning+%7C+Growing+%7C+Exploring;Future+Developer+%26+Tech+Enthusiast" alt="Typing SVG" />
